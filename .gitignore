@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+
+# Keep the sample dataset out only if it's large; comment out if you want it tracked
+# data/telco_churn.csv
